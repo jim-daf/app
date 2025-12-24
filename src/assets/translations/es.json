@@ -285,7 +285,7 @@
             "detailsData": {
                 "salaryPerAnnum": "Salario anual",
                 "employerName": "Nombre de la empresa",
-                "employerAddress": "Dirección de la empresa",
+                "employerAddress": "Dirección del empleador",
                 "employerNature": "Naturaleza de la actividad",
                 "sharesDescription": "Descripción de las acciones/participaciones/depósitos",
                 "sellerName": "Nombre del vendedor",
@@ -316,7 +316,7 @@
                 "retirementDate": "Fecha de jubilación",
                 "previousOccupationDetails": "Detalles de la ocupación/profesión anterior",
                 "previousEmployerName": "Nombre del empleador",
-                "previousEmployerAddress": "Dirección del empleador",
+                "previousEmployerAddress": "Dirección del empleador anterior",
                 "pensionIncomeDetails": "Detalles de la fuente de ingresos de la pensión",
                 "depositsInstitutionName": "Nombre de la institución en la que está abierta la cuenta de ahorros",
                 "accountEstablishmentDate": "Fecha de apertura de la cuenta",
